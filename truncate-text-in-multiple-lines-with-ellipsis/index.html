@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BFE CSS — Truncate text in multiple lines with ellipsis</title>
+  <!-- Main solution. Pick another variant from the list to preview it. -->
+  <link id="solution" rel="stylesheet" href="style.css" />
+  <style>
+    #picker { margin: 8px; font: 14px sans-serif; }
+    h2 { margin: 16px 8px 0; font: bold 14px sans-serif; }
+  </style>
+</head>
+<body>
+  <!-- Problem: https://bigfrontend.dev/css/truncate-text-in-multiple-lines-with-ellipsis -->
+  <select id="picker" aria-label="Solution variant">
+    <option value="style.css">style.css (main: -webkit-line-clamp)</option>
+    <option value="solutions/01-webkit-line-clamp.css">1. -webkit-line-clamp: 3</option>
+    <option value="solutions/02-max-height-fails.css">2. max-height (no ellipsis, fails)</option>
+  </select>
+
+  <h2>1. short text (1 line)</h2>
+  <div class="max-three-lines">1 line from BFE.dev</div>
+
+  <h2>2. short text (2 lines)</h2>
+  <div class="max-three-lines">For 2 lines, his is faily long text from bigfrontend.dev.</div>
+
+  <h2>3. 3 lines (no overflow)</h2>
+  <div class="max-three-lines">And even longer than previous one, this is a very long piece of text for 3 lines on bigfrontend.dev</div>
+
+  <h2>4. more than 3 lines</h2>
+  <div class="max-three-lines">And even longer than previous one, this is a very very very very very very very very very very very long piece of text for 3 lines on bigfrontend.dev</div>
+
+  <script>
+    document.getElementById('picker').addEventListener('change', (e) => {
+      document.getElementById('solution').href = e.target.value;
+    });
+  </script>
+</body>
+</html>
