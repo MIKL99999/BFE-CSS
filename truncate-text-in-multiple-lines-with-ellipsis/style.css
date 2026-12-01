@@ -1,8 +1,8 @@
 /* Problem: https://bigfrontend.dev/css/truncate-text-in-multiple-lines-with-ellipsis */
 
 /* Local preview only: a narrow box so the text overflows. */
-.multi-line {
-  width: 200px;
+.max-three-lines {
+  width: 300px;
   padding: 4px 8px;
   margin: 8px;
   border: 1px solid #ccc;
@@ -10,7 +10,7 @@
 }
 
 /* Solution: -webkit-line-clamp. Works in every modern browser. */
-.multi-line {
+.max-three-lines {
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;

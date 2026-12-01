@@ -4,7 +4,7 @@ Problem: https://bigfrontend.dev/css/truncate-text-in-multiple-lines-with-ellips
 
 Same as [one-line truncation](../truncate-text-with-ellipsis-in-one-line/), but allow up to 3 lines and show `…` at the end of line 3. Shorter text must stay as is.
 
-The problem page did not show its HTML when fetched, so the class name `.multi-line` is assumed by analogy with `.one-line` from problem 2. Rename it if BFE uses another one.
+The class on BFE is `.max-three-lines`; `index.html` uses the same four sample texts as the problem page.
 
 `style.css` holds the main solution (variant 1). Every variant is in `solutions/`; open `index.html` and switch between them with the dropdown.
 
