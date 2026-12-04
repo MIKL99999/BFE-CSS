@@ -1,0 +1,16 @@
+/* Problem: https://bigfrontend.dev/css/two-column-layout */
+
+/* Variant 2: grid, .left is 25% of the width but at least 100px, .right takes the rest */
+.container {
+  height: 300px;
+  display: grid;
+  grid-template-columns: minmax(100px, 25%) auto;
+}
+
+.left {
+  background-color: #f44336;
+}
+
+.right {
+  background-color: #2973af;
+}

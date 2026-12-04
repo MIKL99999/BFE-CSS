@@ -4,14 +4,30 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BFE CSS — Two-column layout</title>
-  <link rel="stylesheet" href="style.css" />
+  <!-- Main solution. Pick another variant from the list to preview it. -->
+  <link id="solution" rel="stylesheet" href="style.css" />
+  <style>
+    #picker { margin: 8px; font: 14px sans-serif; }
+  </style>
 </head>
 <body>
   <!-- Problem: https://bigfrontend.dev/css/two-column-layout -->
   <!-- Resize the window: columns keep a 1:3 ratio until .left hits 100px. -->
+  <select id="picker" aria-label="Solution variant">
+    <option value="style.css">style.css (main: flex-grow)</option>
+    <option value="solutions/01-flex.css">1. flex-grow 1:3</option>
+    <option value="solutions/02-grid.css">2. grid minmax(100px, 25%)</option>
+  </select>
+
   <div class="container">
     <div class="left"></div>
     <div class="right"></div>
   </div>
+
+  <script>
+    document.getElementById('picker').addEventListener('change', (e) => {
+      document.getElementById('solution').href = e.target.value;
+    });
+  </script>
 </body>
 </html>
