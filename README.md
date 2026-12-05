@@ -42,3 +42,4 @@ bfe-css/
 | 1 | [center-an-element-vertically](https://bigfrontend.dev/css/center-an-element-vertically) | ✅ |
 | 2 | [truncate-text-with-ellipsis-in-one-line](https://bigfrontend.dev/css/truncate-text-with-ellipsis-in-one-line) | ✅ |
 | 3 | [truncate-text-in-multiple-lines-with-ellipsis](https://bigfrontend.dev/css/truncate-text-in-multiple-lines-with-ellipsis) | ✅ |
+| 4 | [two-column-layout](https://bigfrontend.dev/css/two-column-layout) | ✅ |
