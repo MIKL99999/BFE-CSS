@@ -43,3 +43,4 @@ bfe-css/
 | 2 | [truncate-text-with-ellipsis-in-one-line](https://bigfrontend.dev/css/truncate-text-with-ellipsis-in-one-line) | ✅ |
 | 3 | [truncate-text-in-multiple-lines-with-ellipsis](https://bigfrontend.dev/css/truncate-text-in-multiple-lines-with-ellipsis) | ✅ |
 | 4 | [two-column-layout](https://bigfrontend.dev/css/two-column-layout) | ✅ |
+| 5 | [modal-with-max-height](https://bigfrontend.dev/css/modal-with-max-height) | ✅ |
