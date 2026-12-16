@@ -1,0 +1,18 @@
+/* Problem: https://bigfrontend.dev/css/checkbox-style */
+
+.my-checkbox {
+  display: flex;
+}
+input[type="checkbox"] {
+  /* Disable default item */
+  appearance: none;
+  align-self: center;
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: 50%;
+  background-color: gray;
+}
+input[type="checkbox"]:checked {
+  background-color: green;
+}
