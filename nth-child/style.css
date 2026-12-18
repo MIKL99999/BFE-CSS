@@ -1,0 +1,15 @@
+/* Problem: https://bigfrontend.dev/css/nth-child */
+
+.row {
+  height: 50px;
+  background-color: #eee;
+  border-bottom: 1px solid #ccc;
+}
+
+.row:nth-child(even) {
+  background-color: #ddd;
+}
+
+.row:first-child {
+  border-top: 1px solid #ccc;
+}
