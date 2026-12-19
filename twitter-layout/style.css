@@ -1,0 +1,54 @@
+/* Problem: https://bigfrontend.dev/css/twitter-layout */
+
+/*
+ * Breakpoints come from the column widths:
+ *   right column fits:  10 + 40 + 240 + 120 + 10 = 420px
+ *   wide left fits:     10 + 80 + 240 + 120 + 10 = 460px
+ */
+
+body {
+  margin: 0;
+}
+
+.container {
+  height: 150px;
+  display: flex;
+  justify-content: center; /* extra space goes evenly to both sides */
+}
+
+/* 1. Narrow: left is 40px, middle stretches */
+.left {
+  background-color: #eee;
+  flex: 0 0 40px;
+}
+
+/* 2. Middle never wider than 240px */
+.middle {
+  background-color: #ddd;
+  flex: 1 1 auto;
+  max-width: 240px;
+}
+
+.right {
+  background-color: #eee;
+  display: none;
+  flex: 0 0 120px;
+}
+
+/* 3 + 5. Enough space: show right column, keep at least 10px to the viewport edges */
+@media (min-width: 420px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .right {
+    display: block;
+  }
+}
+
+/* 4. Even more space: left column grows to 80px */
+@media (min-width: 460px) {
+  .left {
+    flex-basis: 80px;
+  }
+}
