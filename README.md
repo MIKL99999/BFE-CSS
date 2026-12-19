@@ -46,3 +46,4 @@ bfe-css/
 | 5 | [modal-with-max-height](https://bigfrontend.dev/css/modal-with-max-height) | ✅ |
 | 6 | [checkbox-style](https://bigfrontend.dev/css/checkbox-style) | ✅ |
 | 7 | [nth-child](https://bigfrontend.dev/css/nth-child) | ✅ |
+| 8 | [twitter-layout](https://bigfrontend.dev/css/twitter-layout) | ✅ |
