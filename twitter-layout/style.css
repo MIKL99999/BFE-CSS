@@ -16,6 +16,15 @@ body {
   justify-content: center; /* extra space goes evenly to both sides */
 }
 
+/* Labels are centered in each column (as in the expected screenshots) */
+.left,
+.middle,
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* 1. Narrow: left is 40px, middle stretches */
 .left {
   background-color: #eee;
@@ -42,7 +51,7 @@ body {
   }
 
   .right {
-    display: block;
+    display: flex;
   }
 }
 
